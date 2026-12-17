@@ -11,7 +11,7 @@ bool parseNumber(const std::string& text, double lastResult, double& out) {
     try {
         std::size_t used = 0;
         out = std::stod(text, &used);
-        return used == text.size();  // reject things like "12abc"
+        return used == text.size();  
     } catch (...) {
         return false;
     }
