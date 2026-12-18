@@ -14,7 +14,7 @@ int main() {
 
     while (true) {
         std::cout << "> ";
-        if (!std::getline(std::cin, line)) break;  // end of input (Ctrl+Z / Ctrl+D)
+        if (!std::getline(std::cin, line)) break;   
 
         std::istringstream input(line);
         std::string first, opText, second, extra;
